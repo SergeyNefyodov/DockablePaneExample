@@ -2,7 +2,7 @@
 using Autodesk.Revit.UI;
 using System;
 
-namespace DockablePaneExample
+namespace RevitFamilyLibrary
 {
     [Autodesk.Revit.Attributes.Transaction(Autodesk.Revit.Attributes.TransactionMode.Manual)]
     public class ShowCommand : IExternalCommand

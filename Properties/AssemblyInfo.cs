@@ -5,11 +5,11 @@ using System.Runtime.InteropServices;
 // Общие сведения об этой сборке предоставляются следующим набором
 // набора атрибутов. Измените значения этих атрибутов для изменения сведений,
 // связанные со сборкой.
-[assembly: AssemblyTitle("DockablePaneExample")]
+[assembly: AssemblyTitle("RevitFamilyLibrary")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("DockablePaneExample")]
+[assembly: AssemblyProduct("RevitFamilyLibrary")]
 [assembly: AssemblyCopyright("Copyright ©  2024")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
@@ -20,7 +20,7 @@ using System.Runtime.InteropServices;
 [assembly: ComVisible(false)]
 
 // Следующий GUID служит для идентификации библиотеки типов, если этот проект будет видимым для COM
-[assembly: Guid("e45a544c-da4a-4df6-8753-960c2306547c")]
+[assembly: Guid("014C1E67-323C-4A4F-AF5E-7EF0A2529DF7")]
 
 // Сведения о версии сборки состоят из указанных ниже четырех значений:
 //

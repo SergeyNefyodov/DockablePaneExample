@@ -3,7 +3,7 @@ using Autodesk.Revit.UI;
 using System;
 using System.Reflection;
 
-namespace DockablePaneExample
+namespace RevitFamilyLibrary
 {
     public class Application : IExternalApplication
     {

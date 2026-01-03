@@ -1,9 +1,9 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.9.34701.34
+# Visual Studio Version 18
+VisualStudioVersion = 18.1.11312.151 d18.0
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DockablePaneExample", "DockablePaneExample.csproj", "{E45A544C-DA4A-4DF6-8753-960C2306547C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RevitFamilyLibrary", "RevitFamilyLibrary.csproj", "{E45A544C-DA4A-4DF6-8753-960C2306547C}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

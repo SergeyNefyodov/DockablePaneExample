@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace DockablePaneExample
+namespace RevitFamilyLibrary
 {    
     public partial class ExamplePage : Page
     {

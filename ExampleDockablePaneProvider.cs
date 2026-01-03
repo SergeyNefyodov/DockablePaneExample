@@ -1,6 +1,6 @@
 ﻿using Autodesk.Revit.UI;
 
-namespace DockablePaneExample
+namespace RevitFamilyLibrary
 {
     public class ExampleDockablePaneProvider : IDockablePaneProvider
     {
