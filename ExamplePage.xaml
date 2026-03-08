@@ -7,11 +7,16 @@
              mc:Ignorable="d"
              Background="White"
              d:DesignHeight="850" d:DesignWidth="400">
-    <Grid>
+    <StackPanel>
         <TextBlock 
             FontSize="36"
             VerticalAlignment="Top"
             HorizontalAlignment="Center"
             Text="Hello Revit!" />
-    </Grid>
+        <TextBlock 
+            x:Name="MessageTextBlock"
+            FontSize="12"
+            Margin="10"
+            VerticalAlignment="Top" />
+    </StackPanel>
 </Page>

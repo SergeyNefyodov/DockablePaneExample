@@ -46,6 +46,7 @@ namespace DockablePaneExample
             application.CreateRibbonTab(tabName);
             RibbonPanel ribbonPanel = application.CreateRibbonPanel(tabName, "DockablePaneExample");
             AddPushButton(ribbonPanel, "Show panel", assemblyPath, "DockablePaneExample.ShowCommand");
+            AddPushButton(ribbonPanel, "Send message", assemblyPath, "DockablePaneExample.SendMessageCommand");
         }
 
         private PushButton AddPushButton(RibbonPanel ribbonPanel, string buttonName, string path, string linkToCommand)
